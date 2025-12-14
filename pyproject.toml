@@ -8,6 +8,8 @@ readme = "README.md"
 [tool.poetry.dependencies]
 python = "^3.11"
 tensorflow = "^2.20.0"
+flet = {extras = ["all"], version = "^0.28.3"}
+fastapi = "^0.124.4"
 
 
 [tool.poetry.group.dev.dependencies]

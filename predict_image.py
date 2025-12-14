@@ -5,7 +5,7 @@ import numpy as np
 
 model = load_model("pneumonia_model.keras")
 
-img_path = r"C:\Users\2008d\Downloads\chest-xray-pneumonia\chest_xray\train\NORMAL\NORMAL2-IM-1334-0001.jpeg"
+img_path = r"C:\Users\2008d\Downloads\XR_chest_-_pneumonia_with_abscess_and_caverns_-_d0.jpg"
 
 IMG_SIZE = (224, 224)
 img = image.load_img(img_path, target_size=IMG_SIZE)
