@@ -1,0 +1,19 @@
+[tool.poetry]
+name = "pneumonia-xray-model"
+version = "0.1.0"
+description = ""
+authors = ["LordCode <9999269010dddd@gmail.com>"]
+readme = "README.md"
+
+[tool.poetry.dependencies]
+python = "^3.11"
+tensorflow = "^2.20.0"
+
+
+[tool.poetry.group.dev.dependencies]
+ipykernel = "^7.1.0"
+notebook = "^7.5.0"
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
